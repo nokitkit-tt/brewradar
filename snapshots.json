@@ -1,0 +1,22 @@
+[
+ {
+  "file": "2026-12-19_in_blinkit.json",
+  "date": "2026-12-19",
+  "market": "in_blinkit"
+ },
+ {
+  "file": "2026-12-19_jp.json",
+  "date": "2026-12-19",
+  "market": "jp"
+ },
+ {
+  "file": "2026-12-19_news.json",
+  "date": "2026-12-19",
+  "market": "news"
+ },
+ {
+  "file": "2026-12-19_us.json",
+  "date": "2026-12-19",
+  "market": "us"
+ }
+]
