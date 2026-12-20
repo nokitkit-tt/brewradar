@@ -18,5 +18,20 @@
   "file": "2026-12-19_us.json",
   "date": "2026-12-19",
   "market": "us"
+ },
+ {
+  "file": "2026-12-20_in_amazon.json",
+  "date": "2026-12-20",
+  "market": "in_amazon"
+ },
+ {
+  "file": "2026-12-20_jp_amazon.json",
+  "date": "2026-12-20",
+  "market": "jp_amazon"
+ },
+ {
+  "file": "2026-12-20_us_amazon.json",
+  "date": "2026-12-20",
+  "market": "us_amazon"
  }
 ]
