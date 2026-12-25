@@ -35,14 +35,29 @@
   "market": "us_amazon"
  },
  {
+  "file": "2026-12-25_in_amazon.json",
+  "date": "2026-12-25",
+  "market": "in_amazon"
+ },
+ {
   "file": "2026-12-25_in_blinkit.json",
   "date": "2026-12-25",
   "market": "in_blinkit"
  },
  {
+  "file": "2026-12-25_in_blinkit_cities.json",
+  "date": "2026-12-25",
+  "market": "in_blinkit_cities"
+ },
+ {
   "file": "2026-12-25_jp.json",
   "date": "2026-12-25",
   "market": "jp"
+ },
+ {
+  "file": "2026-12-25_jp_amazon.json",
+  "date": "2026-12-25",
+  "market": "jp_amazon"
  },
  {
   "file": "2026-12-25_news.json",
@@ -53,5 +68,10 @@
   "file": "2026-12-25_us.json",
   "date": "2026-12-25",
   "market": "us"
+ },
+ {
+  "file": "2026-12-25_us_amazon.json",
+  "date": "2026-12-25",
+  "market": "us_amazon"
  }
 ]
