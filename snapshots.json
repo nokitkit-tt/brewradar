@@ -73,5 +73,20 @@
   "file": "2026-12-25_us_amazon.json",
   "date": "2026-12-25",
   "market": "us_amazon"
+ },
+ {
+  "file": "2027-01-01_in_blinkit.json",
+  "date": "2027-01-01",
+  "market": "in_blinkit"
+ },
+ {
+  "file": "2027-01-01_jp.json",
+  "date": "2027-01-01",
+  "market": "jp"
+ },
+ {
+  "file": "2027-01-01_news.json",
+  "date": "2027-01-01",
+  "market": "news"
  }
 ]
